@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Loopmark</string>
+    <string name="tracking_channel_name">Live GPS Tracking</string>
+    <string name="tracking_channel_description">Shows ongoing location tracking while collecting map territories.</string>
+    <string name="capture_channel_name">Territory Claims</string>
+    <string name="capture_channel_description">Alerts when a walked or run loop closes and claims new map territory.</string>
+</resources>

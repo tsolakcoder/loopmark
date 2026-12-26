@@ -1,0 +1,6 @@
+{
+  "name": "Loopmark",
+  "description": "Always-on GPS territory collector where walking, running, or cycling in closed loops claims real-world map territory.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
